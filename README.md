@@ -23,6 +23,7 @@ Este projeto foi desenvolvido como parte do desafio prático da formação Power
 ## 📁 Arquivos incluídos
 
 - `DesafioCanvasPowerPlataform_1_0_0_1_managed.zip` – Arquivo do aplicativo Canvas.
+- Planilhas de Cursos e Instrutores para testes
 - `README.md` – Este documento explicativo.
 
 ---
