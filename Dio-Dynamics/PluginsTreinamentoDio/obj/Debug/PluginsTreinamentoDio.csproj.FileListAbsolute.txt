@@ -1,0 +1,9 @@
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\bin\Debug\PluginsTreinamentoDio.dll
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\bin\Debug\PluginsTreinamentoDio.pdb
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\obj\Debug\PluginsTreinamentoDio.csproj.AssemblyReference.cache
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\obj\Debug\PluginsTreinamentoDio.csproj.CoreCompileInputs.cache
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\obj\Debug\PluginsT.ED5D77F4.Up2Date
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\obj\Debug\PluginsTreinamentoDio.dll
+C:\Users\djosep\Documents\Estudos\DIO\Dynamics-365\Dio-Dynamics\PluginsTreinamentoDio\obj\Debug\PluginsTreinamentoDio.pdb

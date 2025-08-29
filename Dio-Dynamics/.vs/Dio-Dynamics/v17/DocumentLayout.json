@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\djosep\\Documents\\Estudos\\DIO\\Dynamics-365\\Dio-Dynamics\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA19D9D-7233-4A12-8156-965A126D4B29}|PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj|c:\\users\\djosep\\documents\\estudos\\dio\\dynamics-365\\dio-dynamics\\pluginstreinamentodio\\createdefaultalunoplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDA19D9D-7233-4A12-8156-965A126D4B29}|PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj|solutionrelative:pluginstreinamentodio\\createdefaultalunoplugin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00000000-0000-0000-0000-000000000000}|\u003CSolution\u003E|PluginsTreinamentoDio||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDA19D9D-7233-4A12-8156-965A126D4B29}|PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj|c:\\users\\djosep\\documents\\estudos\\dio\\dynamics-365\\dio-dynamics\\pluginstreinamentodio\\||{B270807C-D8C6-49EB-8EBE-8E8D566637A1}|5e9a8ac2-4f34-4521-858f-4c248ba31532"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PluginsTreinamentoDio",
+              "DocumentMoniker": "C:\\Users\\djosep\\Documents\\Estudos\\DIO\\Dynamics-365\\Dio-Dynamics\\PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj",
+              "RelativeDocumentMoniker": "PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj",
+              "ToolTip": "C:\\Users\\djosep\\Documents\\Estudos\\DIO\\Dynamics-365\\Dio-Dynamics\\PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj",
+              "RelativeToolTip": "PluginsTreinamentoDio\\PluginsTreinamentoDio.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-20T18:33:06.727Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CreateDefaultAlunoPlugin.cs",
+              "DocumentMoniker": "C:\\Users\\djosep\\Documents\\Estudos\\DIO\\Dynamics-365\\Dio-Dynamics\\PluginsTreinamentoDio\\CreateDefaultAlunoPlugin.cs",
+              "RelativeDocumentMoniker": "PluginsTreinamentoDio\\CreateDefaultAlunoPlugin.cs",
+              "ToolTip": "C:\\Users\\djosep\\Documents\\Estudos\\DIO\\Dynamics-365\\Dio-Dynamics\\PluginsTreinamentoDio\\CreateDefaultAlunoPlugin.cs",
+              "RelativeToolTip": "PluginsTreinamentoDio\\CreateDefaultAlunoPlugin.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwB4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T18:23:34.393Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
